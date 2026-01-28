@@ -1,0 +1,1129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f13e8b37f8457fd45bd37a36ff58a9e8, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.Editor::AkWwiseProjectData
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Virtual Acoustics
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: a4097755f99c7a469b0046c6b369c478
+    ParentPath: Virtual Acoustics\Default Work Unit
+    guid: a4097755f99c7a469b0046c6b369c478
+    GuidInternal: 
+    m_lastTime: -8584320714701770388
+    List: []
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Master-Mixer Hierarchy
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 322e81cb9a91754e812c7b6cd1d675b7
+    ParentPath: Master-Mixer Hierarchy\Default Work Unit
+    guid: 322e81cb9a91754e812c7b6cd1d675b7
+    GuidInternal: 
+    m_lastTime: -8584320714704775095
+    List:
+    - name: Master Audio Bus
+      guid: d8a41415a61d2a41a17e75ca0c2149f3
+      id: 3803692087
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 322e81cb9a91754e812c7b6cd1d675b7
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus
+  BankWwu:
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: SoundBanks
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 0674496a100c5a49b52747e1ed0a13b4
+    ParentPath: SoundBanks\Default Work Unit
+    guid: 0674496a100c5a49b52747e1ed0a13b4
+    GuidInternal: 
+    m_lastTime: -8584320714702120956
+    List:
+    - name: SoundbankOfCrime
+      guid: 7500232652408248bc5515281122adc4
+      id: 1208553843
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 0674496a100c5a49b52747e1ed0a13b4
+      - ElementName: SoundbankOfCrime
+        ObjectType: 7
+        guid: 7500232652408248bc5515281122adc4
+      Path: SoundBanks\Default Work Unit\SoundbankOfCrime
+  EventWwu:
+  - PhysicalPath: Events\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Events
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: cd8fc9860cd97140bb2c4a7cf4707c00
+    ParentPath: Events\Default Work Unit
+    guid: cd8fc9860cd97140bb2c4a7cf4707c00
+    GuidInternal: 
+    m_lastTime: -8584320714705433802
+    List:
+    - name: PlayBookCloseA
+      guid: efe2f2752c84034facb8a99bc87b46a3
+      id: 2838743093
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookCloseA
+        ObjectType: 3
+        guid: efe2f2752c84034facb8a99bc87b46a3
+      Path: Events\Default Work Unit\PlayBookCloseA
+      maxAttenuation: 0
+      maxDuration: 0.16758333
+      minDuration: 0.16758333
+    - name: PlayBookPageTurnA
+      guid: c8ad54575ee7f54fa4969e44a51d857b
+      id: 2595702737
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnA
+        ObjectType: 3
+        guid: c8ad54575ee7f54fa4969e44a51d857b
+      Path: Events\Default Work Unit\PlayBookPageTurnA
+      maxAttenuation: 0
+      maxDuration: 0.24466667
+      minDuration: 0.24466667
+    - name: PlayBookPageTurnB
+      guid: 801b14c49b440c459ba4880e2867d94d
+      id: 2595702738
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnB
+        ObjectType: 3
+        guid: 801b14c49b440c459ba4880e2867d94d
+      Path: Events\Default Work Unit\PlayBookPageTurnB
+      maxAttenuation: 0
+      maxDuration: 0.16008334
+      minDuration: 0.16008334
+    - name: PlayBookPageTurnC
+      guid: f9636d93477c3342ae680f25555227da
+      id: 2595702739
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnC
+        ObjectType: 3
+        guid: f9636d93477c3342ae680f25555227da
+      Path: Events\Default Work Unit\PlayBookPageTurnC
+      maxAttenuation: 0
+      maxDuration: 0.17083333
+      minDuration: 0.17083333
+    - name: PlayBookPageTurnD
+      guid: 79d12235de72804194fdc8ba3cb54e1a
+      id: 2595702740
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnD
+        ObjectType: 3
+        guid: 79d12235de72804194fdc8ba3cb54e1a
+      Path: Events\Default Work Unit\PlayBookPageTurnD
+      maxAttenuation: 0
+      maxDuration: 0.15975
+      minDuration: 0.15975
+    - name: PlayBookPageTurnE
+      guid: 34eabbfa3c860a4bb5522b21406e1378
+      id: 2595702741
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnE
+        ObjectType: 3
+        guid: 34eabbfa3c860a4bb5522b21406e1378
+      Path: Events\Default Work Unit\PlayBookPageTurnE
+      maxAttenuation: 0
+      maxDuration: 0.25214583
+      minDuration: 0.25214583
+    - name: PlayBookPageTurnF
+      guid: ad7e81500a320643b31fd30b32ae3455
+      id: 2595702742
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBookPageTurnF
+        ObjectType: 3
+        guid: ad7e81500a320643b31fd30b32ae3455
+      Path: Events\Default Work Unit\PlayBookPageTurnF
+      maxAttenuation: 0
+      maxDuration: 0.19208333
+      minDuration: 0.19208333
+    - name: PlayBowlHitA
+      guid: 64e1afc80af4a44fb71e511a0760fa76
+      id: 3415342051
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlHitA
+        ObjectType: 3
+        guid: 64e1afc80af4a44fb71e511a0760fa76
+      Path: Events\Default Work Unit\PlayBowlHitA
+      maxAttenuation: 0
+      maxDuration: 0.1121875
+      minDuration: 0.1121875
+    - name: PlayBowlHitB
+      guid: 11ba124c7096e44484fdf6446cac0238
+      id: 3415342048
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlHitB
+        ObjectType: 3
+        guid: 11ba124c7096e44484fdf6446cac0238
+      Path: Events\Default Work Unit\PlayBowlHitB
+      maxAttenuation: 0
+      maxDuration: 0.1396875
+      minDuration: 0.1396875
+    - name: PlayBowlHitC
+      guid: 4f5426b955c8134eaf0efb08a2ea46d5
+      id: 3415342049
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlHitC
+        ObjectType: 3
+        guid: 4f5426b955c8134eaf0efb08a2ea46d5
+      Path: Events\Default Work Unit\PlayBowlHitC
+      maxAttenuation: 0
+      maxDuration: 0.20875
+      minDuration: 0.20875
+    - name: PlayBowlHitD
+      guid: 6eae99244f337441a9ee7d7eca9bb48f
+      id: 3415342054
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlHitD
+        ObjectType: 3
+        guid: 6eae99244f337441a9ee7d7eca9bb48f
+      Path: Events\Default Work Unit\PlayBowlHitD
+      maxAttenuation: 0
+      maxDuration: 0.176875
+      minDuration: 0.176875
+    - name: PlayBowlScrapeA
+      guid: b44007facdd42343b8c55856e7c04fc3
+      id: 4213826044
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlScrapeA
+        ObjectType: 3
+        guid: b44007facdd42343b8c55856e7c04fc3
+      Path: Events\Default Work Unit\PlayBowlScrapeA
+      maxAttenuation: 0
+      maxDuration: 0.24016666
+      minDuration: 0.24016666
+    - name: PlayBowlScrapeB
+      guid: da11cbcc0fd6b74c83bd78095851a69e
+      id: 4213826047
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlScrapeB
+        ObjectType: 3
+        guid: da11cbcc0fd6b74c83bd78095851a69e
+      Path: Events\Default Work Unit\PlayBowlScrapeB
+      maxAttenuation: 0
+      maxDuration: 0.555125
+      minDuration: 0.555125
+    - name: PlayBowlScrapeC
+      guid: 2ff3092152cb95459b066908c35237a3
+      id: 4213826046
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayBowlScrapeC
+        ObjectType: 3
+        guid: 2ff3092152cb95459b066908c35237a3
+      Path: Events\Default Work Unit\PlayBowlScrapeC
+      maxAttenuation: 0
+      maxDuration: 0.5084583
+      minDuration: 0.5084583
+    - name: PlayChairHitA
+      guid: 1bd89b51ca06a047b6d15087b97f7950
+      id: 1963020146
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayChairHitA
+        ObjectType: 3
+        guid: 1bd89b51ca06a047b6d15087b97f7950
+      Path: Events\Default Work Unit\PlayChairHitA
+      maxAttenuation: 0
+      maxDuration: 0.1725
+      minDuration: 0.1725
+    - name: PlayDoorLockA
+      guid: a30db592ea04f24c880a7492665110c1
+      id: 1966475871
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockA
+        ObjectType: 3
+        guid: a30db592ea04f24c880a7492665110c1
+      Path: Events\Default Work Unit\PlayDoorLockA
+      maxAttenuation: 0
+      maxDuration: 0.42204165
+      minDuration: 0.42204165
+    - name: PlayDoorLockB
+      guid: cfb65d33308ff44f8a23b805425b35bc
+      id: 1966475868
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockB
+        ObjectType: 3
+        guid: cfb65d33308ff44f8a23b805425b35bc
+      Path: Events\Default Work Unit\PlayDoorLockB
+      maxAttenuation: 0
+      maxDuration: 0.23879166
+      minDuration: 0.23879166
+    - name: PlayDoorLockC
+      guid: 45b242ef65c47b48a710a2192279b185
+      id: 1966475869
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockC
+        ObjectType: 3
+        guid: 45b242ef65c47b48a710a2192279b185
+      Path: Events\Default Work Unit\PlayDoorLockC
+      maxAttenuation: 0
+      maxDuration: 0.17235416
+      minDuration: 0.17235416
+    - name: PlayDoorLockD
+      guid: 39c3954601900645ac2b60afd265f0fb
+      id: 1966475866
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockD
+        ObjectType: 3
+        guid: 39c3954601900645ac2b60afd265f0fb
+      Path: Events\Default Work Unit\PlayDoorLockD
+      maxAttenuation: 0
+      maxDuration: 0.20616667
+      minDuration: 0.20616667
+    - name: PlayDoorLockE
+      guid: e31aee54f7cd004aa039a3be61ca93b8
+      id: 1966475867
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockE
+        ObjectType: 3
+        guid: e31aee54f7cd004aa039a3be61ca93b8
+      Path: Events\Default Work Unit\PlayDoorLockE
+      maxAttenuation: 0
+      maxDuration: 0.25677082
+      minDuration: 0.25677082
+    - name: PlayDoorLockF
+      guid: 2057b9659525f643b94c1c6642c8d85c
+      id: 1966475864
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDoorLockF
+        ObjectType: 3
+        guid: 2057b9659525f643b94c1c6642c8d85c
+      Path: Events\Default Work Unit\PlayDoorLockF
+      maxAttenuation: 0
+      maxDuration: 0.3961875
+      minDuration: 0.3961875
+    - name: PlayDrawerCloseA
+      guid: f928803b0bd7554883df1699cd0abdb8
+      id: 761334253
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDrawerCloseA
+        ObjectType: 3
+        guid: f928803b0bd7554883df1699cd0abdb8
+      Path: Events\Default Work Unit\PlayDrawerCloseA
+      maxAttenuation: 0
+      maxDuration: 0.18385416
+      minDuration: 0.18385416
+    - name: PlayDrawerOpenA
+      guid: 1675e76febe06a4893d32d8ac82e6aee
+      id: 3975222561
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDrawerOpenA
+        ObjectType: 3
+        guid: 1675e76febe06a4893d32d8ac82e6aee
+      Path: Events\Default Work Unit\PlayDrawerOpenA
+      maxAttenuation: 0
+      maxDuration: 0.32560417
+      minDuration: 0.32560417
+    - name: PlayDrawerOpenB
+      guid: 3da98f72c8c3bb4e995cfec5c11f29ec
+      id: 3975222562
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDrawerOpenB
+        ObjectType: 3
+        guid: 3da98f72c8c3bb4e995cfec5c11f29ec
+      Path: Events\Default Work Unit\PlayDrawerOpenB
+      maxAttenuation: 0
+      maxDuration: 0.38110417
+      minDuration: 0.38110417
+    - name: PlayDrawerOpenC
+      guid: ae9d6bb43a181448882ba99ff4705b56
+      id: 3975222563
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayDrawerOpenC
+        ObjectType: 3
+        guid: ae9d6bb43a181448882ba99ff4705b56
+      Path: Events\Default Work Unit\PlayDrawerOpenC
+      maxAttenuation: 0
+      maxDuration: 0.36502084
+      minDuration: 0.36502084
+    - name: PlayFootstepLeftA
+      guid: 0513fcfe9f29424a94097e58d1cb4f1e
+      id: 1180260883
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepLeftA
+        ObjectType: 3
+        guid: 0513fcfe9f29424a94097e58d1cb4f1e
+      Path: Events\Default Work Unit\PlayFootstepLeftA
+      maxAttenuation: 0
+      maxDuration: 0.22870833
+      minDuration: 0.22870833
+    - name: PlayFootstepLeftB
+      guid: a1e0499c9bb2d94ab22af7775f4a2b84
+      id: 1180260880
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepLeftB
+        ObjectType: 3
+        guid: a1e0499c9bb2d94ab22af7775f4a2b84
+      Path: Events\Default Work Unit\PlayFootstepLeftB
+      maxAttenuation: 0
+      maxDuration: 0.1885
+      minDuration: 0.1885
+    - name: PlayFootstepLeftC
+      guid: f04b51f70f804a4fbd3c32739efff9d7
+      id: 1180260881
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepLeftC
+        ObjectType: 3
+        guid: f04b51f70f804a4fbd3c32739efff9d7
+      Path: Events\Default Work Unit\PlayFootstepLeftC
+      maxAttenuation: 0
+      maxDuration: 0.22979167
+      minDuration: 0.22979167
+    - name: PlayFootstepRightA
+      guid: c681f76b6b62574e84e7c2572d2bc162
+      id: 3603009406
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepRightA
+        ObjectType: 3
+        guid: c681f76b6b62574e84e7c2572d2bc162
+      Path: Events\Default Work Unit\PlayFootstepRightA
+      maxAttenuation: 0
+      maxDuration: 0.262125
+      minDuration: 0.262125
+    - name: PlayFootstepRightB
+      guid: 2325705fb548aa4b807c168fcc9a96ba
+      id: 3603009405
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepRightB
+        ObjectType: 3
+        guid: 2325705fb548aa4b807c168fcc9a96ba
+      Path: Events\Default Work Unit\PlayFootstepRightB
+      maxAttenuation: 0
+      maxDuration: 0.24614583
+      minDuration: 0.24614583
+    - name: PlayFootstepRightC
+      guid: 9307b5a3ca47854ab43e28261c818e89
+      id: 3603009404
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayFootstepRightC
+        ObjectType: 3
+        guid: 9307b5a3ca47854ab43e28261c818e89
+      Path: Events\Default Work Unit\PlayFootstepRightC
+      maxAttenuation: 0
+      maxDuration: 0.249875
+      minDuration: 0.249875
+    - name: PlayGlassClinkA
+      guid: 32f0f501ea95af409d27ff43cc1e7988
+      id: 2759258433
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassClinkA
+        ObjectType: 3
+        guid: 32f0f501ea95af409d27ff43cc1e7988
+      Path: Events\Default Work Unit\PlayGlassClinkA
+      maxAttenuation: 0
+      maxDuration: 0.17625
+      minDuration: 0.17625
+    - name: PlayGlassDragA
+      guid: 1a20a79b8013a84ebd5d5cbb7c5cb5fa
+      id: 3393114160
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassDragA
+        ObjectType: 3
+        guid: 1a20a79b8013a84ebd5d5cbb7c5cb5fa
+      Path: Events\Default Work Unit\PlayGlassDragA
+      maxAttenuation: 0
+      maxDuration: 0.33897915
+      minDuration: 0.33897915
+    - name: PlayGlassDragB
+      guid: 44cef233a0beb24190f0397d4093a05b
+      id: 3393114163
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassDragB
+        ObjectType: 3
+        guid: 44cef233a0beb24190f0397d4093a05b
+      Path: Events\Default Work Unit\PlayGlassDragB
+      maxAttenuation: 0
+      maxDuration: 0.323
+      minDuration: 0.323
+    - name: PlayGlassDragC
+      guid: bce46cf9dfe5684ab2fd691814933991
+      id: 3393114162
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassDragC
+        ObjectType: 3
+        guid: bce46cf9dfe5684ab2fd691814933991
+      Path: Events\Default Work Unit\PlayGlassDragC
+      maxAttenuation: 0
+      maxDuration: 0.168
+      minDuration: 0.168
+    - name: PlayGlassHitTableA
+      guid: dd7c7ea904f8554a82d120b48948cf1a
+      id: 2808328921
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableA
+        ObjectType: 3
+        guid: dd7c7ea904f8554a82d120b48948cf1a
+      Path: Events\Default Work Unit\PlayGlassHitTableA
+      maxAttenuation: 0
+      maxDuration: 0.13433333
+      minDuration: 0.13433333
+    - name: PlayGlassHitTableB
+      guid: 0444d7fa7e921a419e9277640908c180
+      id: 2808328922
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableB
+        ObjectType: 3
+        guid: 0444d7fa7e921a419e9277640908c180
+      Path: Events\Default Work Unit\PlayGlassHitTableB
+      maxAttenuation: 0
+      maxDuration: 0.14135417
+      minDuration: 0.14135417
+    - name: PlayGlassHitTableC
+      guid: f87702f60d919940b89f90c0a3f72527
+      id: 2808328923
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableC
+        ObjectType: 3
+        guid: f87702f60d919940b89f90c0a3f72527
+      Path: Events\Default Work Unit\PlayGlassHitTableC
+      maxAttenuation: 0
+      maxDuration: 0.11620833
+      minDuration: 0.11620833
+    - name: PlayGlassHitTableD
+      guid: 7aaf944131ab3a4cbac6a45dfef910e1
+      id: 2808328924
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableD
+        ObjectType: 3
+        guid: 7aaf944131ab3a4cbac6a45dfef910e1
+      Path: Events\Default Work Unit\PlayGlassHitTableD
+      maxAttenuation: 0
+      maxDuration: 0.18595834
+      minDuration: 0.18595834
+    - name: PlayGlassHitTableE
+      guid: d9a7a3cc9bdab5479fc8f41011c268cb
+      id: 2808328925
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableE
+        ObjectType: 3
+        guid: d9a7a3cc9bdab5479fc8f41011c268cb
+      Path: Events\Default Work Unit\PlayGlassHitTableE
+      maxAttenuation: 0
+      maxDuration: 0.196875
+      minDuration: 0.196875
+    - name: PlayGlassHitTableF
+      guid: ea5352bfab3d5043ba01c4ef06ec3294
+      id: 2808328926
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayGlassHitTableF
+        ObjectType: 3
+        guid: ea5352bfab3d5043ba01c4ef06ec3294
+      Path: Events\Default Work Unit\PlayGlassHitTableF
+      maxAttenuation: 0
+      maxDuration: 0.12902084
+      minDuration: 0.12902084
+    - name: PlayPenWriting
+      guid: 4639f9a9326c874b826a86b072682abc
+      id: 3259354224
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayPenWriting
+        ObjectType: 3
+        guid: 4639f9a9326c874b826a86b072682abc
+      Path: Events\Default Work Unit\PlayPenWriting
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: PlayPlasticHitA
+      guid: dbe884ea93924242a642ec69a8c6553f
+      id: 2235884925
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayPlasticHitA
+        ObjectType: 3
+        guid: dbe884ea93924242a642ec69a8c6553f
+      Path: Events\Default Work Unit\PlayPlasticHitA
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: PlayPlasticHitB
+      guid: 628f23fb9786754ea3b197a4eac8f422
+      id: 2235884926
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayPlasticHitB
+        ObjectType: 3
+        guid: 628f23fb9786754ea3b197a4eac8f422
+      Path: Events\Default Work Unit\PlayPlasticHitB
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: PlayPlasticHitC
+      guid: 50f68ddddfa40347a079390f779525dc
+      id: 2235884927
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayPlasticHitC
+        ObjectType: 3
+        guid: 50f68ddddfa40347a079390f779525dc
+      Path: Events\Default Work Unit\PlayPlasticHitC
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: PlayPlasticHitD
+      guid: 384fcbf156787e468890489d60e6c4e7
+      id: 2235884920
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlayPlasticHitD
+        ObjectType: 3
+        guid: 384fcbf156787e468890489d60e6c4e7
+      Path: Events\Default Work Unit\PlayPlasticHitD
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: PlaySaucepanHitA
+      guid: a98652a3ec7621478c93bc6d60687e7e
+      id: 81533041
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitA
+        ObjectType: 3
+        guid: a98652a3ec7621478c93bc6d60687e7e
+      Path: Events\Default Work Unit\PlaySaucepanHitA
+      maxAttenuation: 0
+      maxDuration: 0.16391666
+      minDuration: 0.16391666
+    - name: PlaySaucepanHitB
+      guid: e9d39e5ded8a3145a9fc44a9630ea522
+      id: 81533042
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitB
+        ObjectType: 3
+        guid: e9d39e5ded8a3145a9fc44a9630ea522
+      Path: Events\Default Work Unit\PlaySaucepanHitB
+      maxAttenuation: 0
+      maxDuration: 0.21447916
+      minDuration: 0.21447916
+    - name: PlaySaucepanHitC
+      guid: 7969769a83671f4aa43524602d303b1e
+      id: 81533043
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitC
+        ObjectType: 3
+        guid: 7969769a83671f4aa43524602d303b1e
+      Path: Events\Default Work Unit\PlaySaucepanHitC
+      maxAttenuation: 0
+      maxDuration: 0.12870833
+      minDuration: 0.12870833
+    - name: PlaySaucepanHitD
+      guid: 4c518515fd0a694eb47bf13245a84587
+      id: 81533044
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitD
+        ObjectType: 3
+        guid: 4c518515fd0a694eb47bf13245a84587
+      Path: Events\Default Work Unit\PlaySaucepanHitD
+      maxAttenuation: 0
+      maxDuration: 0.20072916
+      minDuration: 0.20072916
+    - name: PlaySaucepanHitE
+      guid: ebbf107c8fdb844dbae5b3e78d487863
+      id: 81533045
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitE
+        ObjectType: 3
+        guid: ebbf107c8fdb844dbae5b3e78d487863
+      Path: Events\Default Work Unit\PlaySaucepanHitE
+      maxAttenuation: 0
+      maxDuration: 0.1889375
+      minDuration: 0.1889375
+    - name: PlaySaucepanHitF
+      guid: 0374aae6b748fe4f88f1fb374d5d31bc
+      id: 81533046
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanHitF
+        ObjectType: 3
+        guid: 0374aae6b748fe4f88f1fb374d5d31bc
+      Path: Events\Default Work Unit\PlaySaucepanHitF
+      maxAttenuation: 0
+      maxDuration: 0.23466666
+      minDuration: 0.23466666
+    - name: PlaySaucepanScrapeA
+      guid: 7985bba63be74242abc366b593ee4664
+      id: 3049588706
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanScrapeA
+        ObjectType: 3
+        guid: 7985bba63be74242abc366b593ee4664
+      Path: Events\Default Work Unit\PlaySaucepanScrapeA
+      maxAttenuation: 0
+      maxDuration: 0.20354167
+      minDuration: 0.20354167
+    - name: PlaySaucepanScrapeB
+      guid: 64d07685105e564db82352800f62f482
+      id: 3049588705
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanScrapeB
+        ObjectType: 3
+        guid: 64d07685105e564db82352800f62f482
+      Path: Events\Default Work Unit\PlaySaucepanScrapeB
+      maxAttenuation: 0
+      maxDuration: 0.30633333
+      minDuration: 0.30633333
+    - name: PlaySaucepanScrapeC
+      guid: 0296bfd9c0c5bd4bae154655430d4a0f
+      id: 3049588704
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanScrapeC
+        ObjectType: 3
+        guid: 0296bfd9c0c5bd4bae154655430d4a0f
+      Path: Events\Default Work Unit\PlaySaucepanScrapeC
+      maxAttenuation: 0
+      maxDuration: 0.32089582
+      minDuration: 0.32089582
+    - name: PlaySaucepanScrapeD
+      guid: 9dd34c46f18e8646903b342c8a513f9d
+      id: 3049588711
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanScrapeD
+        ObjectType: 3
+        guid: 9dd34c46f18e8646903b342c8a513f9d
+      Path: Events\Default Work Unit\PlaySaucepanScrapeD
+      maxAttenuation: 0
+      maxDuration: 0.50689584
+      minDuration: 0.50689584
+    - name: PlaySaucepanScrapeE
+      guid: 8505f7c5df6ea741accb36dc7b2ac9e6
+      id: 3049588710
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: cd8fc9860cd97140bb2c4a7cf4707c00
+      - ElementName: PlaySaucepanScrapeE
+        ObjectType: 3
+        guid: 8505f7c5df6ea741accb36dc7b2ac9e6
+      Path: Events\Default Work Unit\PlaySaucepanScrapeE
+      maxAttenuation: 0
+      maxDuration: 0.74139583
+      minDuration: 0.74139583
+  RtpcWwu:
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Game Parameters
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: aadc1ff6fd24fb4ea8986989c35e759c
+    ParentPath: Game Parameters\Default Work Unit
+    guid: aadc1ff6fd24fb4ea8986989c35e759c
+    GuidInternal: 
+    m_lastTime: -8584320714705433802
+    List: []
+  StateWwu:
+  - PhysicalPath: States\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: States
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: d2269f4803c463439de0b36fd142e7fa
+    ParentPath: States\Default Work Unit
+    guid: d2269f4803c463439de0b36fd142e7fa
+    GuidInternal: 
+    m_lastTime: -8584320714701963990
+    List: []
+  SwitchWwu:
+  - PhysicalPath: Switches\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Switches
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 81b6a9bd98c50043a8c38f7fa33685ca
+    ParentPath: Switches\Default Work Unit
+    guid: 81b6a9bd98c50043a8c38f7fa33685ca
+    GuidInternal: 
+    m_lastTime: -8584320714701963990
+    List: []
+  TriggerWwu:
+  - PhysicalPath: Triggers\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Triggers
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 6fc677b5518dd34fbcbf2b0aba97cf6a
+    ParentPath: Triggers\Default Work Unit
+    guid: 6fc677b5518dd34fbcbf2b0aba97cf6a
+    GuidInternal: 
+    m_lastTime: -8584320714701806504
+    List: []
+  ExpandedFileSystemItemIds: 
+  ExpandedWaapiItemIds: 
+  AutoSyncSelection: 0
+  autoPopulateEnabled: 1
+  currentDataSource: 0
+  CurrentPluginConfig: 

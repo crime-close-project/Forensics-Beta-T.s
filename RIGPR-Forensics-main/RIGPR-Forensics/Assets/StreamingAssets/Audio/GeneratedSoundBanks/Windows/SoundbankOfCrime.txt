@@ -1,0 +1,108 @@
+Event	ID	Name			Wwise Object Path	Notes
+	81533041	PlaySaucepanHitA			\Default Work Unit\PlaySaucepanHitA	
+	81533042	PlaySaucepanHitB			\Default Work Unit\PlaySaucepanHitB	
+	81533043	PlaySaucepanHitC			\Default Work Unit\PlaySaucepanHitC	
+	81533044	PlaySaucepanHitD			\Default Work Unit\PlaySaucepanHitD	
+	81533045	PlaySaucepanHitE			\Default Work Unit\PlaySaucepanHitE	
+	81533046	PlaySaucepanHitF			\Default Work Unit\PlaySaucepanHitF	
+	761334253	PlayDrawerCloseA			\Default Work Unit\PlayDrawerCloseA	
+	1180260880	PlayFootstepLeftB			\Default Work Unit\PlayFootstepLeftB	
+	1180260881	PlayFootstepLeftC			\Default Work Unit\PlayFootstepLeftC	
+	1180260883	PlayFootstepLeftA			\Default Work Unit\PlayFootstepLeftA	
+	1963020146	PlayChairHitA			\Default Work Unit\PlayChairHitA	
+	1966475864	PlayDoorLockF			\Default Work Unit\PlayDoorLockF	
+	1966475866	PlayDoorLockD			\Default Work Unit\PlayDoorLockD	
+	1966475867	PlayDoorLockE			\Default Work Unit\PlayDoorLockE	
+	1966475868	PlayDoorLockB			\Default Work Unit\PlayDoorLockB	
+	1966475869	PlayDoorLockC			\Default Work Unit\PlayDoorLockC	
+	1966475871	PlayDoorLockA			\Default Work Unit\PlayDoorLockA	
+	2595702737	PlayBookPageTurnA			\Default Work Unit\PlayBookPageTurnA	
+	2595702738	PlayBookPageTurnB			\Default Work Unit\PlayBookPageTurnB	
+	2595702739	PlayBookPageTurnC			\Default Work Unit\PlayBookPageTurnC	
+	2595702740	PlayBookPageTurnD			\Default Work Unit\PlayBookPageTurnD	
+	2595702741	PlayBookPageTurnE			\Default Work Unit\PlayBookPageTurnE	
+	2595702742	PlayBookPageTurnF			\Default Work Unit\PlayBookPageTurnF	
+	2759258433	PlayGlassClinkA			\Default Work Unit\PlayGlassClinkA	
+	2808328921	PlayGlassHitTableA			\Default Work Unit\PlayGlassHitTableA	
+	2808328922	PlayGlassHitTableB			\Default Work Unit\PlayGlassHitTableB	
+	2808328923	PlayGlassHitTableC			\Default Work Unit\PlayGlassHitTableC	
+	2808328924	PlayGlassHitTableD			\Default Work Unit\PlayGlassHitTableD	
+	2808328925	PlayGlassHitTableE			\Default Work Unit\PlayGlassHitTableE	
+	2808328926	PlayGlassHitTableF			\Default Work Unit\PlayGlassHitTableF	
+	2838743093	PlayBookCloseA			\Default Work Unit\PlayBookCloseA	
+	3049588704	PlaySaucepanScrapeC			\Default Work Unit\PlaySaucepanScrapeC	
+	3049588705	PlaySaucepanScrapeB			\Default Work Unit\PlaySaucepanScrapeB	
+	3049588706	PlaySaucepanScrapeA			\Default Work Unit\PlaySaucepanScrapeA	
+	3049588710	PlaySaucepanScrapeE			\Default Work Unit\PlaySaucepanScrapeE	
+	3049588711	PlaySaucepanScrapeD			\Default Work Unit\PlaySaucepanScrapeD	
+	3393114160	PlayGlassDragA			\Default Work Unit\PlayGlassDragA	
+	3393114162	PlayGlassDragC			\Default Work Unit\PlayGlassDragC	
+	3393114163	PlayGlassDragB			\Default Work Unit\PlayGlassDragB	
+	3415342048	PlayBowlHitB			\Default Work Unit\PlayBowlHitB	
+	3415342049	PlayBowlHitC			\Default Work Unit\PlayBowlHitC	
+	3415342051	PlayBowlHitA			\Default Work Unit\PlayBowlHitA	
+	3415342054	PlayBowlHitD			\Default Work Unit\PlayBowlHitD	
+	3603009404	PlayFootstepRightC			\Default Work Unit\PlayFootstepRightC	
+	3603009405	PlayFootstepRightB			\Default Work Unit\PlayFootstepRightB	
+	3603009406	PlayFootstepRightA			\Default Work Unit\PlayFootstepRightA	
+	3975222561	PlayDrawerOpenA			\Default Work Unit\PlayDrawerOpenA	
+	3975222562	PlayDrawerOpenB			\Default Work Unit\PlayDrawerOpenB	
+	3975222563	PlayDrawerOpenC			\Default Work Unit\PlayDrawerOpenC	
+	4213826044	PlayBowlScrapeA			\Default Work Unit\PlayBowlScrapeA	
+	4213826046	PlayBowlScrapeC			\Default Work Unit\PlayBowlScrapeC	
+	4213826047	PlayBowlScrapeB			\Default Work Unit\PlayBowlScrapeB	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	35634717	Sausepan18	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\81\{81A49CA1-0A60-07BA-F455-8975F0418134}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Sausepan18		41340
+	45031474	Sausepan14	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\A7\{A792BCA7-29AE-C5DB-B61E-027195537C28}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Sausepan14		39240
+	56344957	Door08	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\94\{94452851-2A02-1EC2-3A47-C35A11C36BC0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door08		49460
+	137789677	Notebook18	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\1C\{1C5F6C11-E72B-13B1-BAE3-BBE21F92D002}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook18		37040
+	153346817	Drawers06	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\C0\{C0A37265-1E16-0902-1EE9-49E230AD1484}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Drawers06		73332
+	175305117	Footsteps01	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\FD\{FDDE1ED5-BFC9-AFEE-8C22-68D0E644C54D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps01		44072
+	182021792	BigGlass42	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\0B\{0B42AF3D-06BE-02E7-6314-7A3E18AFAB98}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass42		24932
+	268008753	BigGlass35	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\90\{9024F7B7-C730-2000-4FD5-D475C884D8E1}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass35		34000
+	320619506	Door01	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\BF\{BF7EB50F-940D-B865-F989-FA82A89FB566}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door01		81192
+	320970851	Footsteps17	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\A0\{A01327B7-FECF-D39F-B532-6F5EB43DBDD1}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps17		44280
+	339001392	BigGlass26	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\52\{522BAB89-87F7-96B7-0D8D-95D00BCA5B82}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass26		35864
+	357184605	Drawers16	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\DC\{DC387A41-215B-634A-E870-37B0B0D82C78}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Drawers16		35460
+	407457680	BowlSpoon07	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\9E\{9EAB9387-C1DD-8C90-D4CB-C10D1A6D4430}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon07		46272
+	424069701	Footsteps12	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\A4\{A41E9AA7-0970-5BEB-FB47-FC900898FB66}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps12		47420
+	431692040	SausepanSpoon23	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\AF\{AFA00DAB-5293-2071-1A91-C2DE58BD2F56}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon23		45216
+	468259876	Footsteps20	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\E0\{E01A4B20-6379-03D8-E3A8-31DEB6737667}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps20		48136
+	509823748	Notebook04	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\B2\{B28AE793-77DF-C2CF-343D-187CB53E7B15}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook04		47136
+	516098988	SausepanSpoon06	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\3B\{3B808F8F-0223-C5EC-0333-6AB2C51894D2}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon06		38700
+	519071640	Footsteps05	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\4A\{4A7FD5CB-4526-8A19-363C-5EA4C0CFC520}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps05		36352
+	565730516	BowlSpoon24	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\CE\{CE7FF3CF-D988-35D9-52CC-935F6E67195B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon24		97784
+	574565866	Drawers09	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\9F\{9F52FCC8-A858-4C90-5D38-A5C2935DF837}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Drawers09		70244
+	581816223	Footsteps02	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\07\{07855219-724E-1787-B7E8-584CA4BA4C46}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps02		50488
+	602908900	SausepanSpoon19	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\88\{8897234E-C709-A9C8-6BBD-893A2216EFDA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon19		97484
+	634521577	BowlSpoon08	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\BA\{BA769C25-519E-E4E6-0CC7-E6BBC7FC33B8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon08		26980
+	666834180	SausepanSpoon15	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\99\{99A8AA45-2F9E-317A-04B6-1AD7CFF712A0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon15		36436
+	668785298	BigGlass22	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\57\{57B1A618-7767-AA2D-BB9C-FD6611F6D4EC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass22		22472
+	681879205	Door33	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\F3\{F3EB9465-E9B1-6D91-46BE-15426590159B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door33		76228
+	682791562	SausepanSpoon04	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\68\{68AFDEFD-5029-0C2E-D2F9-1319EE07E8E8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon04		24872
+	711795054	Sausepan23	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\19\{1926BAAE-1A8A-764C-391C-DA63A65FDCEB}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Sausepan23		58976
+	746444397	BigGlass14	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\57\{5704D73E-1C59-4723-61AE-316E509E50EA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass14		32416
+	758165695	Sausepan12	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\1B\{1BA9779D-1FC7-6638-25AA-B94107892E59}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Sausepan12		31632
+	762671056	Notebook10	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\2E\{2E0B1414-DD56-B4E4-F23E-C4C62AC30398}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook10		30832
+	786835321	BowlSpoon23	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\E9\{E929100F-C08B-65C9-67DF-B1CD36562BCF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon23		106744
+	796117246	BigGlass08	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\D9\{D94905EA-9BB6-9598-2134-9451C79B2687}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass08		62176
+	803930013	Notebook16	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\42\{42935532-1546-00F4-6FDB-512A995E320C}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook16		48572
+	855024364	Notebook06	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\B4\{B4B3294F-6B0D-E0DC-F836-25B356E5CD8D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook06		30896
+	857062646	BigGlass30	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\8C\{8CAE2243-6C2A-496A-DCAD-F74318714AA2}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass30		37960
+	872517296	Chair07	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\EC\{EC0493C7-8DEC-59DE-0490-E3859517970D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Chair07		33280
+	884143587	SausepanSpoon02	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\AB\{AB37D5B8-3A93-7E60-5E8B-EF36F8084530}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon02		61772
+	886750130	Drawers02	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\18\{182A648C-CA25-61E2-373F-47BED22FA8B6}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Drawers02		62676
+	888167101	Door02	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\5A\{5AA7D5F2-2318-A160-9931-CF64A09C296F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door02		46008
+	912052987	Notebook07	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\1C\{1C794796-72CE-4E18-C984-400022B66787}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook07		32960
+	912700401	Notebook13	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\F5\{F5EE4393-383C-F14E-6E72-B7C5B0FAF9AB}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Notebook13		32336
+	919446784	BigGlass04	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\F7\{F7F06E4B-D536-0B9C-003C-2A89970252FD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass04		25952
+	950956354	Door06	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\0E\{0E7A3AEB-BCEF-3218-D6F8-CEEC4E38DD49}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door06		39744
+	982848725	SausepanSpoon27	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\8A\{8A30EDE2-C37E-DAE7-116E-517CDE718A53}.wem		\Actor-Mixer Hierarchy\Default Work Unit\SausepanSpoon27		142508
+	1001343797	BowlSpoon12	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\82\{82B236B9-A71D-BF5B-4552-7B4F8C7BE16A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon12		40240
+	1002664752	BigGlass07	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\30\{3084DEE1-C0F9-B51E-F006-4927FFAD2B5A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass07		65244
+	1010547868	Door03	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\22\{22FAA85A-31B0-0125-A71E-098881D35684}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Door03		33252
+	1045240446	BowlSpoon29	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\20\{209B90B6-EC7D-F28F-43A7-20B783CB8DC4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon29		34120
+	1060562108	BigGlass19	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\25\{25CF71ED-55C4-D663-8D8C-A7A84C226743}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BigGlass19		27300
+	1072078632	BowlSpoon03	C:\Users\drewb\OneDrive\Documents\GitHub\Forensics 2\RIGPR-Forensics\Wwise\ActinWwiseForSomeCrimes\.cache\4A\{4ABB2402-7BC7-2551-ECEE-A445C3F6FADD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\BowlSpoon03		21700
+

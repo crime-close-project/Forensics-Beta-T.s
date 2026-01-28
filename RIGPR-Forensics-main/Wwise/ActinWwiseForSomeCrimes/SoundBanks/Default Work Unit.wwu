@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6A497406-0C10-495A-B527-47E1ED0A13B4}" SchemaVersion="123">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{6A497406-0C10-495A-B527-47E1ED0A13B4}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="SoundbankOfCrime" ID="{26230075-4052-4882-BC55-15281122ADC4}">
+					<ObjectInclusionList>
+						<ObjectRef Name="PlayGlassHitTableC" ID="{F60277F8-910D-4099-B89F-90C0A3F72527}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassClinkA" ID="{01F5F032-95EA-40AF-9D27-FF43CC1E7988}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassHitTableB" ID="{FAD74404-927E-411A-9E92-77640908C180}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlHitD" ID="{2499AE6E-334F-4174-A9EE-7D7ECA9BB48F}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnD" ID="{3522D179-72DE-4180-94FD-C8BA3CB54E1A}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanScrapeE" ID="{C5F70585-6EDF-41A7-ACCB-36DC7B2AC9E6}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassDragB" ID="{33F2CE44-BEA0-41B2-90F0-397D4093A05B}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnC" ID="{936D63F9-7C47-4233-AE68-0F25555227DA}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanScrapeA" ID="{A6BB8579-E73B-4242-ABC3-66B593EE4664}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnF" ID="{50817EAD-320A-4306-B31F-D30B32AE3455}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlScrapeA" ID="{FA0740B4-D4CD-4323-B8C5-5856E7C04FC3}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassHitTableF" ID="{BF5253EA-3DAB-4350-BA01-C4EF06EC3294}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockF" ID="{65B95720-2595-43F6-B94C-1C6642C8D85C}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlHitB" ID="{4C12BA11-9670-44E4-84FD-F6446CAC0238}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockD" ID="{4695C339-9001-4506-AC2B-60AFD265F0FB}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnB" ID="{C4141B80-449B-450C-9BA4-880E2867D94D}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitB" ID="{5D9ED3E9-8AED-4531-A9FC-44A9630EA522}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlScrapeC" ID="{2109F32F-CB52-4595-9B06-6908C35237A3}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanScrapeD" ID="{464CD39D-8EF1-4686-903B-342C8A513F9D}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitA" ID="{A35286A9-76EC-4721-8C93-BC6D60687E7E}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayChairHitA" ID="{519BD81B-06CA-47A0-B6D1-5087B97F7950}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassHitTableE" ID="{CCA3A7D9-DA9B-47B5-9FC8-F41011C268CB}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDrawerOpenC" ID="{B46B9DAE-183A-4814-882B-A99FF4705B56}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDrawerCloseA" ID="{3B8028F9-D70B-4855-83DF-1699CD0ABDB8}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDrawerOpenA" ID="{6FE77516-E0EB-486A-93D3-2D8AC82E6AEE}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockC" ID="{EF42B245-C465-487B-A710-A2192279B185}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockE" ID="{54EE1AE3-CDF7-4A00-A039-A3BE61CA93B8}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitC" ID="{9A766979-6783-4A1F-A435-24602D303B1E}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepLeftA" ID="{FEFC1305-299F-4A42-9409-7E58D1CB4F1E}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassHitTableA" ID="{A97E7CDD-F804-4A55-82D1-20B48948CF1A}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassDragC" ID="{F96CE4BC-E5DF-4A68-B2FD-691814933991}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepRightC" ID="{A3B50793-47CA-4A85-B43E-28261C818E89}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepLeftB" ID="{9C49E0A1-B29B-4AD9-B22A-F7775F4A2B84}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnE" ID="{FABBEA34-863C-4B0A-B552-2B21406E1378}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepRightB" ID="{5F702523-48B5-4BAA-807C-168FCC9A96BA}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanScrapeC" ID="{D9BF9602-C5C0-4BBD-AE15-4655430D4A0F}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassHitTableD" ID="{4194AF7A-AB31-4C3A-BAC6-A45DFEF910E1}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlScrapeB" ID="{CCCB11DA-D60F-4CB7-83BD-78095851A69E}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockA" ID="{92B50DA3-04EA-4CF2-880A-7492665110C1}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanScrapeB" ID="{8576D064-5E10-4D56-B823-52800F62F482}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitE" ID="{7C10BFEB-DB8F-4D84-BAE5-B3E78D487863}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlHitC" ID="{B926544F-C855-4E13-AF0E-FB08A2EA46D5}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepRightA" ID="{6BF781C6-626B-4E57-84E7-C2572D2BC162}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitD" ID="{1585514C-0AFD-4E69-B47B-F13245A84587}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayGlassDragA" ID="{9BA7201A-1380-4EA8-BD5D-5CBB7C5CB5FA}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDrawerOpenB" ID="{728FA93D-C3C8-4EBB-995C-FEC5C11F29EC}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookCloseA" ID="{75F2E2EF-842C-4F03-ACB8-A99BC87B46A3}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayFootstepLeftC" ID="{F7514BF0-800F-4F4A-BD3C-32739EFFF9D7}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBowlHitA" ID="{C8AFE164-F40A-4FA4-B71E-511A0760FA76}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayDoorLockB" ID="{335DB6CF-8F30-4FF4-8A23-B805425B35BC}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlayBookPageTurnA" ID="{5754ADC8-E75E-4FF5-A496-9E44A51D857B}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlaySaucepanHitF" ID="{E6AA7403-48B7-4FFE-88F1-FB374D5D31BC}" WorkUnitID="{86C98FCD-D90C-4071-BB2C-4A7CF4707C00}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

@@ -1,0 +1,29 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "ActinWwiseForSomeCrimes",
+   "GUID": "{CBDB6CC2-99D7-40F4-B5D9-767E65A381DD}",
+   "Generator": "2024.1.7.8863"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Windows",
+    "GUID": "{D8D522FD-A3E2-4623-A968-8C96C9BD62CD}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows/"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{AD524D97-A2AC-4413-88BF-41AF967C99BF}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{F258731D-7E8F-6A6B-7384-AD86D01AAB09}"
+ }
+}
