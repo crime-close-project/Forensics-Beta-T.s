@@ -921,6 +921,7 @@ GameObject:
   - component: {fileID: 391434131}
   - component: {fileID: 391434130}
   - component: {fileID: 391434129}
+  - component: {fileID: 391434133}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -1020,6 +1021,29 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &391434133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391434128}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68026964cdd79be4d8824951125e247c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceVarList
+  itemName: Cube
+  itemWeight: 0
+  needsKnifeTube: 0
+  locationFound: Unknown
+  isBagged: 0
+  uncontaminated: 1
+  evidenceTag: Untagged
+  baggedID: 0
+  interactions: []
+  prefab: {fileID: 391434128}
+  icon: {fileID: 0}
 --- !u!1 &476045879
 GameObject:
   m_ObjectHideFlags: 0
@@ -8508,6 +8532,7 @@ GameObject:
   - component: {fileID: 2104270615}
   - component: {fileID: 2104270617}
   - component: {fileID: 2104270616}
+  - component: {fileID: 2104270618}
   m_Layer: 0
   m_Name: UI
   m_TagString: Untagged
@@ -8642,8 +8667,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 605710b59527fa2419acef8a2a4b7901, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIStorage
+  itemlist: {fileID: 2104270618}
   playerPickUp: {fileID: 1002640507}
   uiInput: {fileID: 2104270616}
+--- !u!114 &2104270618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2104270610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64980d6996120e499933e3b5407b43c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoredItemScript
+  items: []
 --- !u!1 &2105377284
 GameObject:
   m_ObjectHideFlags: 0

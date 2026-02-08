@@ -1,12 +1,12 @@
 using UnityEngine;
-using System.Collections;
 using System.Collections.Generic;
-using System.IO;
-using System.Diagnostics;
+
 
 public class GetEvidenceType : MonoBehaviour
 {
+    public GameObject targetObject; 
 
+    
     public string itemName;
     public int itemWeight;
     public bool needsKnifeTube;
@@ -17,15 +17,33 @@ public class GetEvidenceType : MonoBehaviour
     public int baggedID;
     public List<string> interactions;
 
-    public GameObject gameObject;
-
     EvidenceItem[] allEvidenceItems = EvidenceItem.GetAvailableEvidenceTypes();
 
     public void FindCorrectClass()
     {
+        GameObject obj = targetObject != null ? targetObject : this.gameObject;
+
+        
+        var comp = obj.GetComponent<EvidenceVarList>();
+        if (comp != null)
+        {
+            itemName = comp.itemName;
+            itemWeight = comp.itemWeight;
+            needsKnifeTube = comp.needsKnifeTube;
+            locationFound = comp.locationFound;
+            isBagged = comp.isBagged;
+            uncontaminated = comp.uncontaminated;
+            evidenceTag = comp.evidenceTag;
+            baggedID = comp.baggedID;
+            interactions = new List<string>(comp.interactions);
+            Debug.Log("Found evidence via EvidenceComponent: " + itemName);
+            return;
+        }
+
+        
         foreach (EvidenceItem evidence in allEvidenceItems)
         {
-            if (evidence.itemName == gameObject.name)
+            if (evidence.itemName == obj.name)
             {
                 itemName = evidence.itemName;
                 itemWeight = evidence.itemWeight;
@@ -35,18 +53,15 @@ public class GetEvidenceType : MonoBehaviour
                 uncontaminated = evidence.uncontaminated;
                 evidenceTag = evidence.evidenceTag;
                 baggedID = evidence.baggedID;
-                interactions = evidence.interactions;
-                UnityEngine.Debug.Log("Found evidence: " + itemName + ", Weight: " + itemWeight + ", Needs Knife Tube: " + needsKnifeTube);
+                interactions = new List<string>(evidence.interactions ?? new List<string>());
+                Debug.Log("Found evidence via table: " + itemName);
                 return;
             }
         }
-        UnityEngine.Debug.LogWarning("No matching evidence found for: " + gameObject.name);
+        Debug.LogWarning("No matching evidence found for: " + obj.name);
     }
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         FindCorrectClass();
     }
-
 }
